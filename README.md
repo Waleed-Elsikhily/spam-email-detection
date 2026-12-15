@@ -11,7 +11,7 @@ The user pastes an email into the web interface, the text is cleaned with an NLP
 
 ##  Live Demo
 
-[Open the deployed app](https://YOUR-APP-NAME.streamlit.app)  
+[Open the deployed app]([https://YOUR-APP-NAME.streamlit.app](https://spam-email-detection-pvh57pdfwdcs4kqiedp4gk.streamlit.app/))  
 
 
 
