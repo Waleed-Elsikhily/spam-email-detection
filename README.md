@@ -47,7 +47,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Your browser opens automatically. If it doesn't, go to http://localhost:8501.
 
 > The first start downloads a few small NLTK files, so it may take a few seconds. Press `Ctrl + C` in the terminal to stop the app.
 
