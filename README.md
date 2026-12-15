@@ -22,7 +22,7 @@ The user pastes an email into the web interface, the text is cleaned with an NLP
 **1. Download the project**
 
 On the GitHub page click **Code → Download ZIP**, then unzip it.
-(If you use Git: `git clone https://github.com/<your-username>/<your-repo-name>.git`)
+(If you use Git: `git clone (https://github.com/Waleed-Elsikhily/spam-email-detection)`)
 
 **2. Open a terminal inside the project folder**
 
